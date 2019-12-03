@@ -1,0 +1,1 @@
+Mũ đồng phục trung tâm Tiếng Anh màu trắng được thiết kế khá đơn giản, chữ in nổi bật trên tone màu trắng. Cùng khám phá thêm chi tiết về mẫu mũ đồng phục này tại: https://www.bici.vn/p/mu-trung-tam-tieng-anh-seamap.html
