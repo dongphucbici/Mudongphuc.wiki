@@ -1,4 +1,4 @@
-Mũ lưỡi trai đồng phục là sản phẩm được các đơn vị kinh doanh, các tập thể lớp quan tâm hiện nay. Cùng tìm hiểu cho mình những thông tin thật hữu ích thông qua bài chia sẻ dưới đây bạn nhé!
+[Mũ lưỡi trai đồng phục](https://github.com/dongphucbici/Mudongphuc/wiki/M%C5%A9-L%C6%B0%E1%BB%A1i-Trai-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c---%C4%90%E1%BB%8Ba-Ch%E1%BB%89-May-M%C5%A9-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-T%E1%BA%A1i-%C4%90%C3%A0-N%E1%BA%B5ng) là sản phẩm được các đơn vị kinh doanh, các tập thể lớp quan tâm hiện nay. Cùng tìm hiểu cho mình những thông tin thật hữu ích thông qua bài chia sẻ dưới đây bạn nhé!
 
 Mũ Lưỡi Trai hay theo cách gọi một một số người là Nón Lưỡi Trai hay nón kết là một trong những sản phẩm thời trang khá phổ biến trên thế giới! Ngoài việc sử dụng như một công cụ che nắng che mưa, làm đẹp theo cách thông thường nhất, mũ lưỡi trai còn được dùng như một sản phẩm quảng cáo, nhận diện thương hiệu của các doanh nghiệp, trong đó phần lớn là các công ty du lịch và tổ chức sự kiện.
 
